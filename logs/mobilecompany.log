@@ -1,0 +1,29 @@
+2025-11-30 11:12:32.832 [main] INFO  com.mobilecompany.impl.AddClientCommand - Ініціалізація системи управління мобільною компанією.
+2025-11-30 11:12:32.865 [main] INFO  com.mobilecompany.impl.AddClientCommand - Система запущена. Очікування команд.
+2025-11-30 11:13:03.096 [main] INFO  com.mobilecompany.impl.AddClientCommand - Виконання команди: Додавання нового тарифу
+2025-11-30 11:13:16.896 [main] FATAL com.mobilecompany.impl.AddClientCommand - Помилка формату числа при додаванні тарифу.
+java.lang.NumberFormatException: For input string: "ghj"
+	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:588) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:685) ~[?:?]
+	at com.mobilecompany.impl.AddTariffCommand.execute(AddTariffCommand.java:34) [classes/:?]
+	at com.mobilecompany.Menu.run(Menu.java:80) [classes/:?]
+	at com.mobilecompany.Main.main(Main.java:33) [classes/:?]
+2025-11-30 11:13:53.807 [main] INFO  com.mobilecompany.util.FileManager - Спроба експорту даних у CSV файл: ygvfcd
+2025-11-30 11:13:53.807 [main] INFO  com.mobilecompany.util.FileManager - Дані успішно експортовано у CSV файл: ygvfcd
+2025-11-30 11:19:08.049 [main] INFO  com.mobilecompany.impl.AddClientCommand - Ініціалізація системи управління мобільною компанією.
+2025-11-30 11:19:08.064 [main] INFO  com.mobilecompany.impl.AddClientCommand - Система запущена. Очікування команд.
+2025-11-30 11:21:47.097 [main] INFO  com.mobilecompany.impl.AddClientCommand - Ініціалізація системи управління мобільною компанією.
+2025-11-30 11:21:47.113 [main] INFO  com.mobilecompany.impl.AddClientCommand - Система запущена. Очікування команд.
+2025-11-30 11:22:03.606 [main] INFO  com.mobilecompany.impl.AddClientCommand - Виконання команди: Додавання нового тарифу
+2025-11-30 11:22:10.984 [main] FATAL com.mobilecompany.impl.AddClientCommand - Помилка формату числа при додаванні тарифу.
+java.lang.NumberFormatException: For input string: "ert"
+	at jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:2054) ~[?:?]
+	at jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110) ~[?:?]
+	at java.lang.Double.parseDouble(Double.java:944) ~[?:?]
+	at com.mobilecompany.impl.AddTariffCommand.execute(AddTariffCommand.java:31) [classes/:?]
+	at com.mobilecompany.Menu.run(Menu.java:80) [classes/:?]
+	at com.mobilecompany.Main.main(Main.java:33) [classes/:?]
+2025-11-30 11:22:23.560 [main] INFO  com.mobilecompany.impl.AddClientCommand - Виконання команди: Показати всі тарифи
+2025-11-30 11:22:23.561 [main] WARN  com.mobilecompany.impl.AddClientCommand - Список тарифів порожній.
+2025-11-30 11:22:30.770 [main] INFO  com.mobilecompany.impl.AddClientCommand - Система завершує роботу.

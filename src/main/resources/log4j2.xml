@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout
+                    pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <RollingFile name="File" fileName="logs/mobilecompany.log"
+                     filePattern="logs/mobilecompany-%d{yyyy-MM-dd}.%i.log.gz">
+            <PatternLayout
+                    pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy/>
+                <SizeBasedTriggeringPolicy size="10 MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="10"/>
+        </RollingFile>
+
+        <Smtp name="Mail" subject="КРИТИЧНА ПОМИЛКА MobileCompany"
+
+              to="nadia2411122000@gmail.com"         from="nadia2411122000@gmail.com"           smtpHost="smtp.gmail.com"
+              smtpPort="465"                              smtpUsername="nadia2411122000@gmail.com"   smtpPassword="gkuf obqz mcmu geqq"             smtpProtocol="smtps"                        bufferSize="1"
+              ignoreExceptions="false">
+            <ThresholdFilter level="FATAL" onMatch="ACCEPT" onMismatch="DENY"/>
+            <PatternLayout
+                    pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %logger{36} - %msg%n%throwable"/>
+        </Smtp>
+    </Appenders>
+
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
+            <AppenderRef ref="Mail"/>
+        </Root>
+    </Loggers>
+</Configuration>
